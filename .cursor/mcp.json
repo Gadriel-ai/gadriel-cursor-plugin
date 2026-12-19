@@ -2,7 +2,7 @@
   "mcpServers": {
     "gadriel": {
       "command": "npx",
-      "args": ["-y", "gadriel@1.9.0", "code", "mcp"]
+      "args": ["-y", "gadriel@1.10.0", "code", "mcp"]
     }
   }
 }
